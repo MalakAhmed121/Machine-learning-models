@@ -14,9 +14,9 @@ A collection of Machine Learning and Deep Learning projects covering data prepro
 |-------|------|
 | Linear Regression | Regression |
 | Logistic Regression | Classification |
-| K-Nearest Neighbors (KNN) | Classification |
+| K-Nearest Neighbors (KNN) | Classification & Regression |
 | Naive Bayes | Classification |
-| Support Vector Machine (SVM) | Classification |
+| Support Vector Machine (SVM) | Classification & Regression |
 | Random Forest | Ensemble Learning |
 | AdaBoost | Ensemble Learning |
 
